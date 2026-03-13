@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Trang web của QA</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding-top: 50px; background-color: #f4f4f9; }
+    button { padding: 15px 30px; font-size: 18px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 8px; transition: 0.3s; }
+    button:hover { background-color: #0056b3; }
+    #content { margin-top: 20px; font-size: 20px; color: #333; font-weight: bold; display: none; }
+  </style>
+</head>
+<body>
+
+  <h2>Hello QA nha, bấm vào nút bên dưới đi xem tui để cái text gì nè</h2>
+  
+  <button onclick="showMessage()">Bấm vào đây xem bí mật</button>
+
+  <div id="content">QA ngủ sớm đi ha, muộn lắm rùi đóoooo biết chưa</div>
+
+  <script>
+    function showMessage() {
+      var x = document.getElementById("content");
+      x.style.display = "block"; // Hiện nội dung khi bấm nút
+    }
+  </script>
+
+</body>
+</html>
